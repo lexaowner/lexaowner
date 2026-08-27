@@ -53,11 +53,5 @@
       <rect x="0" y="0" width="92" height="38" rx="12" fill="#18181A" stroke="#303033"/><text class="pill" x="18" y="24">React</text>
       <rect x="104" y="0" width="126" height="38" rx="12" fill="#18181A" stroke="#303033"/><text class="pill" x="122" y="24">Tailwind CSS</text>
     </g>
-
-    <text class="label" x="430" y="288">BOTS / AUTOMATION</text>
-    <g transform="translate(430 306)">
-      <rect x="0" y="0" width="132" height="38" rx="12" fill="#18181A" stroke="#303033"/><text class="pill" x="18" y="24">Telegram API</text>
-      <rect x="144" y="0" width="94" height="38" rx="12" fill="#18181A" stroke="#303033"/><text class="pill" x="162" y="24">aiogram</text>
-    </g>
   </g>
 </svg>
